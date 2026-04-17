@@ -1,0 +1,18 @@
+{
+    "name": "TypeRegstries.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:490ef5436bc01464c8278323cdb1e140"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": true,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

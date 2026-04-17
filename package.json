@@ -1,0 +1,12 @@
+{
+  "name": "com.popcron.generated-type-registries",
+  "version": "1.0.0",
+  "description": "Auto generates type registration to avoid finding them using reflection at runtime",
+  "author": {
+    "name": "popcron",
+    "url": "https://github.com/popcron/generated-type-registries"
+  },
+  "displayName": "Generated Type Registries",
+  "type": "library",
+  "unity": "6000.0"
+}
